@@ -14,6 +14,8 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+  // For Prisma CLI v6 compatibility we keep the URL here.
+  // If you upgrade to Prisma v7+, remove this and rely on prisma.config.ts instead.
   url      = env("DATABASE_URL")
 }
 
